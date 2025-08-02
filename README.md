@@ -1,5 +1,5 @@
-# amazon-clone
-Static Amazon UI clone built with HTML & CSS.
+
+
 # Amazon Clone (HTML & CSS)
 
 A static frontend replica of Amazon’s core UI components, built using **HTML5** and **CSS3**.  
